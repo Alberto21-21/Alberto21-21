@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Alberto García Moreno
 
-<!--
-**Alberto21-21/Alberto21-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web junior en Ciudad Real.
 
-Here are some ideas to get you started:
+**Stack:** Java · Spring · React · MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+
+- [SalvandoHuellas](https://github.com/Alberto21-21/ProyectoProtectora) — Aplicación web para centralizar la gestión de una protectora de animales, desde los cuidados hasta las solicitudes de adopción.
+- [Agenda Personal Académica](https://github.com/Alberto21-21/proyecto-cooworking) — Agenda web para organizar tareas, exámenes y eventos en un calendario.
+
+## Contacto
+
+[https://www.linkedin.com/in/alberto-garcia-12a56b194]
